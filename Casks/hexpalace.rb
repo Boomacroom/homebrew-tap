@@ -1,9 +1,9 @@
 cask "hexpalace" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.2"
-  sha256 arm:   "afc4f398314917dadcfea3527be7b28d1489ebc0b24294afd835ee30c29dfff9",
-         intel: "e323c6e22a54e11181e612d01bfc8061d3ccb72c26a7056c4a2ab2fc3669f42e"
+  version "1.5.3"
+  sha256 arm:   "63ca0423e2e81ee92347fcf8684fbd3002336abea3b2d8ac9af0d705f3b056ba",
+         intel: "2526305f1d9d5cee842128bdb24650f12f91acbefb5afcc287b91b2606efdfaf"
 
   url "https://hexpalace.com/dl/HexPalace-#{version}-mac-#{arch}.dmg"
   name "HexPalace"
